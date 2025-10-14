@@ -1,0 +1,111 @@
+:root{
+  --accent: #2aa39a;
+  --dark: #073642;
+  --muted: #6b6b6b;
+  --bg: #f7f9f8;
+  --white: #ffffff;
+  --max-width: 1000px;
+}
+
+*{box-sizing:border-box}
+body{
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--dark);
+  margin: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.cv-container{
+  width: var(--max-width);
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 24px;
+  background: var(--white);
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+
+/* LEFT */
+.left-col{
+  background: linear-gradient(180deg, var(--accent), #1f9a90);
+  color: #fff;
+  padding: 28px;
+}
+.left-col .monogram{
+  width: 86px;
+  height: 86px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.12);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:28px;
+  font-weight:700;
+  margin-bottom: 16px;
+}
+.left-col .name{
+  margin: 0;
+  font-size: 20px;
+}
+.left-col .title{
+  margin: 6px 0 18px;
+  opacity: 0.95;
+}
+.left-col h3{ margin-top: 18px; margin-bottom:8px; font-size:14px; text-transform:uppercase; letter-spacing:0.6px; opacity:0.95}
+.left-col p, .left-col li{ font-size: 14px; margin:6px 0; color: rgba(255,255,255,0.95); }
+.left-col ul{ padding-left: 16px; margin:0; }
+
+/* RIGHT */
+.right-col{ padding: 28px; }
+.right-col h2{ margin-top:0; color: var(--dark); border-bottom: 2px solid #eee; padding-bottom:8px; margin-bottom:12px; font-size:18px; }
+.job, .edu{ margin-bottom:14px; }
+.job-head{ display:flex; justify-content:space-between; gap:12px; align-items:flex-start; }
+.period{ font-size:13px; color:var(--muted); width:120px; flex-shrink:0; }
+.role, .school{ font-weight:600; display:block; }
+.desc{ margin:8px 0 0; color:#333; }
+
+/* responsive */
+@media (max-width:780px){
+  .cv-container{ grid-template-columns: 1fr; }
+  .left-col{ text-align:center; }
+  .period{ display:block; width:100%; }
+}
+/* Section Sở thích */
+.left-col .hobbies {
+  margin-top: 20px;
+}
+
+.left-col .hobbies h3 {
+  font-size: 16px;
+  color: #ffffff; /* hoặc màu bạn muốn cho tiêu đề */
+  background-color: #2c3e50; /* nền giống các section khác nếu có */
+  padding: 5px 10px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.left-col .hobbies ul {
+  list-style: none; /* bỏ dấu chấm đầu dòng */
+  padding-left: 0;
+}
+
+.left-col .hobbies ul li {
+  font-size: 14px;
+  padding: 3px 0;
+  position: relative;
+  padding-left: 20px;
+  color: #333;
+}
+
+/* Thêm icon nhỏ trước mỗi sở thích */
+.left-col .hobbies ul li::before {
+  content: "★"; /* bạn có thể đổi thành bất kỳ icon nào */
+  position: absolute;
+  left: 0;
+  color: #e67e22; /* màu icon */
+  font-size: 12px;
+  top: 2px;
+}

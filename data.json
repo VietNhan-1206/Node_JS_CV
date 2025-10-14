@@ -1,0 +1,48 @@
+{
+  "name": "Trần Viết Nhân",
+  "title": "Lập trình viên",
+  "contact": {
+    "email": "VietNhan@example.com",
+    "phone": "0123 456 789",
+    "location": "Thành phố Huế"
+  },
+  "summary": "Là sinh viên năm 4 công nghệ thông tin nền tảng vững chắc, tôi mong muốn được thực tập tại doanh nghiệp để áp dụng kiến ​​thức đã học vào môi trường thực tế. Tôi hy vọng có cơ hội học hỏi quy trình phát triển phần mềm chuyên nghiệp và đóng góp ý kiến ​​cho các dự án của công ty. Với 4 năm theo học tại trường Đại học Khoa học, tôi muốn có thêm kinh nghiệm thực tế, hướng tới trở thành một lập trình viên giỏi và sau này là team lead.",
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Python",
+    "C",
+    "C++",
+    "SQL",
+    "GitHub: https://github.com/VietNhan-1206"
+  ],
+  "experience": [
+    {
+      "period": "2023 - nay",
+      "role": "Phát triển hệ thống quản lý thư viện",
+      "company": "Đại học Khoa Học Huế",
+      "desc": "Cải thiện chức năng quản lý, nâng cao trải nghiệm người dùng, cho phép thêm, xóa, chuyển tập tin/thư mục hoạt động."
+    },
+    {
+      "period": "2024",
+      "role": "Phát triển hệ thống quản lý kho hàng",
+      "company": "Chuỗi cửa hàng thức ăn nhanh",
+      "desc": "Xây dựng hệ thống giám sát, kiểm tra và tính toán số lượng hàng hóa xuất/nhập, giúp giảm hao hụt và tăng hiệu quả quản lý."
+    }
+  ],
+  "education": [
+    {
+      "period": "2022 - 2026",
+      "school": "Đại học Khoa Học Huế",
+      "degree": "Công nghệ thông tin - Chuyên ngành Công nghệ phần mềm"
+    }
+  ],
+  "hobbies": [
+    "Đọc sách",
+    "Du lịch",
+    "Thể thao",
+    "Nấu ăn",
+    "Nuôi mèo"
+  ]
+}

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title><%= cv.name %> - CV</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="cv-container">
+    <aside class="left-col">
+      <div class="logo">
+        <!-- monogram circle -->
+        <div class="monogram"><%= cv.name.split(' ').map(n=>n[0]).slice(0,2).join('').toUpperCase() %></div>
+      </div>
+      <h1 class="name"><%= cv.name %></h1>
+      <p class="title"><%= cv.title %></p>
+
+      <section class="contact">
+        <h3>Thông tin cá nhân</h3>
+        <p><strong>Email:</strong> <%= cv.contact.email %></p>
+        <p><strong>Phone:</strong> <%= cv.contact.phone %></p>
+        <p><strong>Địa chỉ:</strong> <%= cv.contact.location %></p>
+      </section>
+
+      <section class="skills">
+        <h3>Kĩ năng</h3>
+        <ul>
+          <% cv.skills.forEach(function(s){ %>
+            <li><%= s %></li>
+          <% }) %>
+        </ul>
+      </section>
+      <section class="hobbies">
+  <h3>Sở thích</h3>
+  <ul>
+    <% cv.hobbies.forEach(function(hobby){ %>
+      <li><%= hobby %></li>
+    <% }) %>
+  </ul>
+</section>
+
+    </aside>
+
+    <main class="right-col">
+      <section class="summary">
+        <h2>Mục tiêu nghề nghiệp</h2>
+        <p><%= cv.summary %></p>
+      </section>
+
+      <section class="experience">
+        <h2>Kinh nghiệm</h2>
+        <% cv.experience.forEach(function(exp){ %>
+          <div class="job">
+            <div class="job-head">
+              <span class="period"><%= exp.period %></span>
+              <span class="role"><%= exp.role %> - <%= exp.company %></span>
+            </div>
+            <p class="desc"><%= exp.desc %></p>
+          </div>
+        <% }) %>
+      </section>
+
+      <section class="education">
+        <h2>Học vấn</h2>
+        <% cv.education.forEach(function(ed){ %>
+          <div class="edu">
+            <span class="period"><%= ed.period %></span>
+            <span class="school"><%= ed.school %> — <%= ed.degree %></span>
+          </div>
+        <% }) %>
+      </section>
+    </main>
+  </div>
+</body>
+</html> 
